@@ -80,8 +80,10 @@ public class CellPhoneApplication {
     public static void display (CellPhone phone1, CellPhone phone2) {
         StringBuilder builder = new StringBuilder();
 
+        // Initiates the while loop
         int i = 0;
 
+        // While loop to keep going until i is more than 1
         while (i <= 1) {
             if (i == 0) {
                 // StringBuilder to take less space
@@ -108,6 +110,7 @@ public class CellPhoneApplication {
 
                 phone2.dial(phone1.getPhoneNumber());
             }
+            // Add 1 to i after
                 i++;
         }
     }
