@@ -9,7 +9,6 @@ public class CellPhone {
     private String carrier;
     private String phoneNumber;
     private String owner;
-    private String dial;
 
     // Parameterless constructor
     public CellPhone () {
@@ -18,7 +17,6 @@ public class CellPhone {
         this.carrier = " ";
         this.phoneNumber = " ";
         this.owner = " ";
-        this.dial = " ";
     }
 
     // Getters and Setters

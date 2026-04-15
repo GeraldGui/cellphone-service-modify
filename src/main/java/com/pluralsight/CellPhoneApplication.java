@@ -66,9 +66,7 @@ public class CellPhoneApplication {
         phone2.setPhoneNumber(phoneNumber2);
         phone2.setOwner(owner2);
 
-
         display(phone1, phone2);
-
 
         // Close Scanner
         myObj.close();
