@@ -74,9 +74,6 @@ public class CellPhoneApplication {
         myObj.close();
     }
 
-    public static void userPhoneInformation (Scanner myObj) {
-
-    }
     public static void display (CellPhone phone1, CellPhone phone2) {
         StringBuilder builder = new StringBuilder();
 
